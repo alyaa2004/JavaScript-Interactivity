@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Web Page</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <h1> JavaScript Interactivity </h1>
+
+  <!-- Part 1: Event Handling -->
+  <button id="darkModeBtn">Toggle Dark Mode</button>
+  <p id="hoverText">Hover over me!</p>
+
+  <!-- Part 2: Interactive Elements -->
+  <h2>Counter Game </h2>
+  <button id="counterBtn">Click Me</button>
+  <p>Count: <span id="counter">0</span></p>
+
+  <h2>FAQ </h2>
+  <div class="faq">
+    <button class="faq-toggle">What is JavaScript?</button>
+    <p class="faq-answer">JavaScript is a programming language for the web!</p>
+  </div>
+  <div class="faq">
+    <button class="faq-toggle">What is DOM?</button>
+    <p class="faq-answer">DOM = Document Object Model, a way to interact with HTML using JS.</p>
+  </div>
+
+  <!-- Part 3: Form Validation -->
+  <h2>Signup Form </h2>
+  <form id="signupForm">
+    <label>Name: <input type="text" id="name"></label><br>
+    <label>Email: <input type="text" id="email"></label><br>
+    <label>Password: <input type="password" id="password"></label><br>
+    <button type="submit">Submit</button>
+  </form>
+  <p id="formMessage"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>

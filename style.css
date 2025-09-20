@@ -1,0 +1,24 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.dark-mode {
+  background: #222;
+  color: #fff;
+}
+
+.faq-answer {
+  display: none;
+  margin-left: 10px;
+  color: rgb(197, 139, 139);
+}
+
+.error {
+  color: rgb(178, 140, 140);
+}
+
+.success {
+  color: green;
+}
